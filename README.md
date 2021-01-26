@@ -1,29 +1,12 @@
-# README #
+## TERRA PC ­MICRO 5000 NUC NUC6i5SYK
 
-This README would normally document whatever steps are necessary to get your application up and running.
+EFI-Folder for MacOS BigSur
+Opencore Bootloader
+https://github.com/acidanthera/OpenCorePkg
 
-### What is this repository for? ###
+Intel Core i5-6260U Prozessor
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+Bios Version SYSKLi35.86A.0042.2016.0409.1246
 
-### How do I get set up? ###
-
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
-
-### Contribution guidelines ###
-
-* Writing tests
-* Code review
-* Other guidelines
-
-### Who do I talk to? ###
-
-* Repo owner or admin
-* Other community or team contact
+Complete installation instructions can be found at this link.  
+https://www.hackintosh-forum.de
