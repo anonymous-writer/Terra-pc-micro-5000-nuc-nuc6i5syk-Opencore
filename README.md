@@ -1,6 +1,6 @@
 ## TERRA PC ­MICRO 5000 NUC NUC6i5SYK
 
-EFI-Folder for MacOS BigSur - Ventura
+EFI-Folder for MacOS BigSur - Sonoma
 Opencore Bootloader
 https://github.com/acidanthera/OpenCorePkg
 
